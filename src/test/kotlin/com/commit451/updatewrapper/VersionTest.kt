@@ -12,6 +12,7 @@ class VersionTest {
     fun fetchVersionTest() {
         val release = GradleVersionGetter.version()
         Assert.assertNotNull(release)
+        Assert.assertTrue(release!!.matches(Regex("\\d+\\.\\d+\\.\\d+")))
     }
 
     @Test

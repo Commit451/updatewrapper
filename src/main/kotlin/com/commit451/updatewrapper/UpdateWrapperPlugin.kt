@@ -8,7 +8,7 @@ import org.gradle.api.Project
  */
 class UpdateWrapperPlugin : Plugin<Project> {
 
-    override fun apply(project: Project?) {
-        project!!.tasks.create("updatewrapper", UpdateWrapperTask::class.java)
+    override fun apply(project: Project) {
+        project.tasks.register("updatewrapper", UpdateWrapperTask::class.java)
     }
 }
