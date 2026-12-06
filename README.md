@@ -2,7 +2,7 @@
 
 Gradle plugin that updates the gradle wrapper to the latest and greatest stable release.
 
-[![Build Status](https://travis-ci.org/Commit451/updatewrapper.svg?branch=master)](https://travis-ci.org/Commit451/updatewrapper) [![](https://jitpack.io/v/Commit451/updatewrapper.svg)](https://jitpack.io/#Commit451/updatewrapper)
+[![CI](https://github.com/Commit451/updatewrapper/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Commit451/updatewrapper/actions/workflows/ci.yml) [![](https://jitpack.io/v/Commit451/updatewrapper.svg)](https://jitpack.io/#Commit451/updatewrapper)
 
 # Gradle Dependency
 This plugin is available via JitPack
